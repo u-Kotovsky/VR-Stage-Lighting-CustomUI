@@ -2,6 +2,10 @@
 
 This repository contains modified prefab & script for the [VR-Stage-Lighting](https://github.com/AcChosen/VR-Stage-Lighting) package made by myself.
 
+# Archival notice
+> [!WARNING]
+> This is no longer maintained. Main goal is on [VR-Stage-Lighting-plus](https://github.com/u-Kotovsky/VR-Stage-Lighting-plus)
+
 ![Modified VR-Stage-Lighting preview](/assets/images/preview_2.8.0.png)
 
 # Installation
